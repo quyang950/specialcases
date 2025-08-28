@@ -1,0 +1,18 @@
+{
+  "known_systems": [
+    "自定义业务系统A",
+    "customBusinessSystem",
+    "特殊-监控-服务"
+  ],
+  "exclude_words": [
+    "通用系统",
+    "基础服务"
+  ],
+  "custom_patterns": [
+    {
+      "pattern": "\\w*模块",
+      "description": "以模块结尾的名称",
+      "priority": 80
+    }
+  ]
+}
