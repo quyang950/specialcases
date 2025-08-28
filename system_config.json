@@ -1,0 +1,19 @@
+{
+  "known_systems": [
+    "自定义系统名称1",
+    "自定义系统名称2",
+    "customsystem1",
+    "customservice"
+  ],
+  "exclude_words": [
+    "不需要替换的词汇1",
+    "不需要替换的词汇2"
+  ],
+  "custom_patterns": [
+    {
+      "pattern": "\\w*自定义后缀",
+      "description": "自定义模式描述",
+      "priority": 85
+    }
+  ]
+}
